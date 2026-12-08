@@ -31,7 +31,7 @@ export function GeolocationCardAbstract() {
             status.textContent = "Locating…";
             navigator.geolocation.getCurrentPosition(success, error);
         }
-        document.querySelector("#find-me").addEventListener("click", geoFindMe);
+        //document.querySelector("#find-me").addEventListener("click", geoFindMe);
     }
 
     
@@ -131,7 +131,7 @@ export function GeolocationCardAbstract() {
                 {loading ? "Getting location..." : "Get my location"}
             </button>
 
-            <button id="find-me">Show my location</button><br />
+            <button id="find-me" onClick="geoFindMe()">Show my location</button><br />
             <p id="status"></p>
             <a id="map-link" href="" target="_blank">Location unknown</a>
 
