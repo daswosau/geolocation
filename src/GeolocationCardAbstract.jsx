@@ -31,9 +31,10 @@ export function GeolocationCardAbstract() {
             status.textContent = "Locating…";
             navigator.geolocation.getCurrentPosition(success, error);
         }
+        document.querySelector("#find-me").addEventListener("click", geoFindMe);
     }
 
-    document.querySelector("#find-me").addEventListener("click", geoFindMe);
+    
 
     const styles = {
         container: {
